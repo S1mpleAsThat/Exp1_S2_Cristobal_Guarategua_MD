@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5D59E107-CD4F-7E16-37A3-6095231BADA9" name="Relation_8">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="EMPLEADO_RUT" id="07CC6BA6-FB07-3E19-99AE-F4F4020EDCFA">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F6B0EE3A-FB6F-D2F7-D2CE-62D9DB85BBCB" referredColumn="BCAD4E5E-1E93-541D-D738-AC9710A94259"/>
+</associations>
+</Column>
+<Column name="ADMINISTRATIVO_ADMINISTRATIVO_ID" id="87985200-2034-4C69-3F1D-2D2C54E2F7F9">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8D1B406F-0CEB-8ED9-6984-6EA4374B1C71" referredColumn="B2D7045A-DC8A-CB72-0CA9-0D8D26A87826"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C4B229E6-B646-EF53-E05D-A3F7D327AD42" name="Relation_8_PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="07CC6BA6-FB07-3E19-99AE-F4F4020EDCFA"/>
+<colUsage columnID="87985200-2034-4C69-3F1D-2D2C54E2F7F9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2C33F92A-D52E-FB54-1B3C-365D6C10E1E8" name="Relation_8_EMPLEADO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C72997E6-1C85-E9CE-3AB6-6D3417F0ABC4</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="07CC6BA6-FB07-3E19-99AE-F4F4020EDCFA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="37CD82C3-4388-C4E9-838B-7448D3EB80AE" name="Relation_8_ADMINISTRATIVO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C72997E6-1C85-E9CE-3AB6-6D3417F0ABC4</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="87985200-2034-4C69-3F1D-2D2C54E2F7F9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

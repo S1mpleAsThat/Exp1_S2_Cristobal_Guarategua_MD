@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="9AF20C00-C5D6-3A0F-16A4-E3515586EEB3" containerWithKeyObject="6478A126-B9AA-DE6C-703E-8D2CBE1C515F" localFKIndex="F85D63A2-DA5E-B1BE-58FA-57A3933CE51F" name="VUELO_FLOTA_AVIONES_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>E3E5772E-E098-0934-2709-DBC9D490490F</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<referredTableLongName>FLOTA_AVIONES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6AA5D880-5177-914D-0B05-9C18BFA2D0F5</referredTableID>
+<keyObject>57EBA40F-DE05-A28A-4BCE-03BFD7DD37BF</keyObject>
+<referredKeyID>57EBA40F-DE05-A28A-4BCE-03BFD7DD37BF</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>MATRICULA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

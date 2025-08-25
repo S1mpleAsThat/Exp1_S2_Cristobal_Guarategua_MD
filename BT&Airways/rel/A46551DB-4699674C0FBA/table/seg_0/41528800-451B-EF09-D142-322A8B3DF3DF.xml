@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="41528800-451B-EF09-D142-322A8B3DF3DF" name="PILOTO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>469D1AAB-CFFD-1E6D-E9C6-3331BBE3A033</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="AFP" id="8747B324-0DF5-6A3B-C97A-206D3EEE3B6A">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>8AF9FA88-65CA-E23B-33EF-451375C8E74F</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HORAS_VUELO" id="14BFA55D-51C3-7925-A75A-79EECDDD294E">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>DFF16CCA-C065-BC5D-571E-3D1534B08C87</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PILOTO_ID" id="CE0F2E5F-5603-AEF4-43D5-2ED4E6C3AFBA">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1BCCF81E-B17C-332C-0E56-662BAE29712D" name="PILOTO_PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="CE0F2E5F-5603-AEF4-43D5-2ED4E6C3AFBA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

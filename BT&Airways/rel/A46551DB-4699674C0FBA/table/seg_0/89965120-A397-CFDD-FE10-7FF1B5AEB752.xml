@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89965120-A397-CFDD-FE10-7FF1B5AEB752" name="RESERVA_VUELO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C4A2F7E8-A9CF-3849-37CB-F185BFE2F5B3</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="N_RESERVA" id="FCD8977A-86DC-608E-53E4-D1C6830C96A6">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>F40A0A52-362B-6D07-6907-C9A66E244878</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_RESERVA" id="9484C43A-D017-B21F-8D97-EDB66A209375">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C8A91B17-A75D-22FD-24F3-F7A27EAF1518</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_VIAJE" id="621BA839-404C-5490-7AF8-A746824F62E8">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>E82FE623-D4CE-6ADB-678D-8219C079F4D9</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESTADO" id="7C9CA003-45CE-9F5B-7A6D-EAAA27A0EEB0">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>95F24344-6DB2-9F5A-6FF4-278B143FDF99</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PASAJERO_NPASAPORTE_RUT" id="5FAED140-0C17-12B3-2626-5E08B20F9FEC">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>417C1FC9-C9ED-0286-3306-D3CB72237037</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="915BE37D-63EE-F092-A036-60393F6671CE" referredColumn="D843808D-07BA-7D34-E40F-CD099FEA687F"/>
+</associations>
+</Column>
+<Column name="VUELO_N_VUELO" id="E578B832-1E61-2321-9F16-F8585D670066">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C216549F-17C6-7ADE-B6E4-3FC84A3DD18B</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="98E8F517-50E3-C8B7-E500-8AA0C6CD1332" referredColumn="0462AD98-6B23-453F-A865-C04C4959F17B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B886CE4D-E792-F6A4-7902-40709C5E3DDB" name="RESERVA_VUELO_PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>26ECF422-1ABC-0A20-9A78-FC06DFD589D1</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FCD8977A-86DC-608E-53E4-D1C6830C96A6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6046AA40-454F-EA93-F3E8-667EFD512D5F" name="RESERVA_VUELO__IDX">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>EC94A18D-47E9-6E1A-4277-69252E600116</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="E578B832-1E61-2321-9F16-F8585D670066"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="448C30A2-8B12-C65D-6A3F-8C98DD4AD372" name="RESERVA_VUELO_PASAJERO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>62C8DFC6-E553-6905-6C44-5062B50563E4</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5FAED140-0C17-12B3-2626-5E08B20F9FEC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8010EC26-E419-2FCE-1194-45616914AAD5" name="RESERVA_VUELO_VUELO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>EC94A18D-47E9-6E1A-4277-69252E600116</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E578B832-1E61-2321-9F16-F8585D670066"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

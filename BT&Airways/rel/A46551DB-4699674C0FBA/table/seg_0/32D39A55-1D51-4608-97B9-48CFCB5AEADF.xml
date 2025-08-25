@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="32D39A55-1D51-4608-97B9-48CFCB5AEADF" name="EMPLEADO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>9BA5DEFA-7204-E0BC-CB8F-4F2AEDABD536</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RUT" id="BCAD4E5E-1E93-541D-D738-AC9710A94259">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>4DE46F33-E678-B09E-3B30-995259AF0899</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE" id="0AC9462F-E026-AB6B-AE28-72C78B61AA07">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>6D576F1C-B109-3EDF-36E1-49BE0AEBF1D7</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO_PATERNO" id="2FB65D03-E035-0CEB-91F7-7F939A0EB825">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>1EDA204E-C64A-940D-64D8-27D71D89241A</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO_MATERNO" id="0EFBDDF3-0F0F-DB20-EE17-D328A4566966">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>F15B4CA9-3C8E-8336-E0AF-C7C2595DD314</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_INGRESO" id="2B87C4DD-85FE-FBEE-FEF1-188944B2F85B">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>CA1037B4-4258-AB40-AE98-8012AB4EE903</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFONO_CONTACTO" id="4A81AEA3-FFFD-4E65-90BD-DE5D3119C794">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>3D755498-3F5C-49CF-753C-D0912E175774</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<ownDataTypeParameters>,12,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PASAJERO_NPASAPORTE_RUT" id="B4437A17-2DBB-1D30-1F2B-1DAFA1704770">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>F5414F3E-12D1-A26E-6B8C-73BC18A5CC95</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D0CCDEBE-7324-46D6-DE9B-BE77FA4353E0" referredColumn="D843808D-07BA-7D34-E40F-CD099FEA687F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2826AF82-9E79-D314-7FA3-0C0D3679F90B" name="EMPLEADO_PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>4E0FE5BB-0F02-AA24-3BD7-4D4A1035E4B1</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BCAD4E5E-1E93-541D-D738-AC9710A94259"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E98ED035-C88B-C19B-9F49-C240595B8670" name="EMPLEADO__IDX">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>82414770-59F4-F619-4645-902E77E2DA56</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="B4437A17-2DBB-1D30-1F2B-1DAFA1704770"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C23D5F4C-8027-CE82-200E-8742423A3476" name="EMPLEADO_PASAJERO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>82414770-59F4-F619-4645-902E77E2DA56</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B4437A17-2DBB-1D30-1F2B-1DAFA1704770"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

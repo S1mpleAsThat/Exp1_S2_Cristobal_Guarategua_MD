@@ -1,0 +1,160 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6478A126-B9AA-DE6C-703E-8D2CBE1C515F" name="VUELO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>19198001-4416-D2C3-5C4D-D79E13E66FBF</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="N_VUELO" id="0462AD98-6B23-453F-A865-C04C4959F17B">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>5FF9DE46-99EB-2CB9-9960-106456B93C2E</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_DESPEGUE" id="41DE1E01-D662-1E57-9C75-DEEB94AE99B7">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>451D3959-B23B-D0A4-3B3D-927C8E4F26A4</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_LLEGADA" id="859BE3AA-85D7-4CAC-A045-1D707B4ACA03">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>FD2D6E5F-62BE-2240-BF99-9ABFDCF214A9</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CIUDAD_DESTINO" id="E2F1A25C-51DE-973A-E39A-36737AC5A1FA">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>1999CB09-ADEF-0B22-AED3-12D93A2EE52A</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CIUDAD_ORIGEN" id="26610B08-5829-CC24-CF6B-DFA48A4ECFC1">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>7CF386C4-13C8-C8D7-B06C-7D4EA0FC83E8</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HORA_LLEGADA" id="ECAA99B7-2126-E7FE-E0F6-5A49B7B5EF5C">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>C0D9D2BC-3630-1944-B036-55DE31CA128B</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FLOTA_AVIONES_MATRICULA" id="700B8D36-9CFC-E737-CC36-ED1B2B0949F4">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>6B013CB8-04C2-D5F9-0D38-D4F34519F4D8</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9AF20C00-C5D6-3A0F-16A4-E3515586EEB3" referredColumn="B60DE072-E384-D326-75C4-17FC0F6DCD34"/>
+</associations>
+</Column>
+<Column name="RESERVA_VUELO_N_RESERVA" id="83740037-885B-6808-C42E-E3B462250724">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>3BC0B402-E750-FC1A-61E8-CF6FF6BAB22D</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="26108830-9510-B27F-DFC7-A2D67F4A4CED" referredColumn="FCD8977A-86DC-608E-53E4-D1C6830C96A6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="61A3CC43-F3CB-662D-CCAC-29B95BF1AEFC" name="VUELO_PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>8A0A83E2-2A64-4D8C-7F1F-835BA9859D36</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0462AD98-6B23-453F-A865-C04C4959F17B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="672778E7-1798-2494-0C1B-8B89AC467559" name="VUELO__IDX">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>EC94A18D-47E9-6E1A-4277-69252E600116</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="83740037-885B-6808-C42E-E3B462250724"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F85D63A2-DA5E-B1BE-58FA-57A3933CE51F" name="VUELO_FLOTA_AVIONES_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>E3E5772E-E098-0934-2709-DBC9D490490F</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="700B8D36-9CFC-E737-CC36-ED1B2B0949F4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4ECDD384-D3E2-C249-82DC-D935B6CEF981" name="VUELO_RESERVA_VUELO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>EC94A18D-47E9-6E1A-4277-69252E600116</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="83740037-885B-6808-C42E-E3B462250724"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

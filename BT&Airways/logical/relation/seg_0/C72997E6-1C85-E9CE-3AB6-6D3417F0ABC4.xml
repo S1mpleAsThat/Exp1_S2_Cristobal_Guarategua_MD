@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_8" directorySegmentName="seg_0" id="C72997E6-1C85-E9CE-3AB6-6D3417F0ABC4">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 22:48:17 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<engineerTo>
+<item key="A46551DB-2AEE-C671-FFE8-4699674C0FBA" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>9BA5DEFA-7204-E0BC-CB8F-4F2AEDABD536</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>840FB48C-C9BD-A4DC-96B3-EE2B98D4C75B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

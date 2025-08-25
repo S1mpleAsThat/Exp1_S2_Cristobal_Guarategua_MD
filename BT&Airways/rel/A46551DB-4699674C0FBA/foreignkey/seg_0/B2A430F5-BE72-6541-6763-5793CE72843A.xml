@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B2A430F5-BE72-6541-6763-5793CE72843A" containerWithKeyObject="790F27BF-ED8C-4DE8-4B1E-D97A0F6F74FC" localFKIndex="BB4352F1-C8EB-D2A7-984A-95630AE3F284" name="PASAJERO_EMPLEADO_FK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 23:01:53 UTC</createdTime>
+<generatorID>82414770-59F4-F619-4645-902E77E2DA56</generatorID>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<referredTableLongName>EMPLEADO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>32D39A55-1D51-4608-97B9-48CFCB5AEADF</referredTableID>
+<keyObject>2826AF82-9E79-D314-7FA3-0C0D3679F90B</keyObject>
+<referredKeyID>2826AF82-9E79-D314-7FA3-0C0D3679F90B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>RUT</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

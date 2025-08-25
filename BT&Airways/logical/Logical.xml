@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="1A9392EE-1559-CABB-4D97-0F2865FCE2D6" mainViewID="A748D5C7-AE03-CD8E-3A66-295AA5C17E90">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-08-25 19:31:07 UTC</createdTime>
+<ownerDesignName>BT&amp;Airways</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
